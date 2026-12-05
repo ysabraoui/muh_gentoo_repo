@@ -1,0 +1,3 @@
+post_src_unpack() {
+	sed -i 's/-lutil//' "${S}"/src/Makefile
+}

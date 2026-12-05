@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+<maintainer type="person" proxied="yes">
+	<email>chicago@blkid.net</email>
+	<name>Chicago</name>
+</maintainer>
+<maintainer type="person">
+	<email>robbat2@gentoo.org</email>
+</maintainer>
+<maintainer type="project">
+	<email>openstack@gentoo.org</email>
+	<name>Openstack</name>
+</maintainer>
+<maintainer type="project">
+	<email>virtualization@gentoo.org</email>
+	<name>Gentoo Virtualization Project</name>
+</maintainer>
+<maintainer type="project">
+	<email>xen@gentoo.org</email>
+	<name>Gentoo Xen Project</name>
+</maintainer>
+<use>
+	<flag name="xenstore">Install the bundled xenstore command line client (xenstore-read, xenstore-write, ...) instead of using the one from <pkg>app-emulation/xen-tools</pkg></flag>
+</use>
+<upstream>
+	<remote-id type="github">xenserver/xe-guest-utilities</remote-id>
+</upstream>
+</pkgmetadata>
