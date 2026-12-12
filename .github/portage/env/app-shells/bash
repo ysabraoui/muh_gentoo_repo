@@ -1,0 +1,14 @@
+post_pkg_postinst() {
+	for file in \
+		/etc/bash/bash_logout \
+		/etc/bash/bashrc \
+		/etc/bash/bashrc.d/10-gentoo-color.bash \
+		/etc/bash/bashrc.d/10-gentoo-title.bash \
+		/etc/profile.d/00-prompt-command.sh \
+		/etc/skel/.bash_logout \
+		/etc/skel/.bash_profile \
+		/etc/skel/.bashrc
+	do
+		[[ -f "$file" ]] && rm "$file"
+	done
+}

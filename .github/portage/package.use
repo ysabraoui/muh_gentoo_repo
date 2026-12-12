@@ -1,0 +1,60 @@
+media-video/mpv				lua lua_single_target_luajit -drm -egl -libmpv -uchardet -lua_single_target_lua5-1
+net-misc/aria2				bittorrent adns -libxml2
+x11-wm/dwm				savedconfig
+llvm-core/clang				-llvm_targets_BPF -llvm_targets_NVPTX -llvm_targets_AMDGPU -static-analyzer
+llvm-core/llvm				-llvm_targets_BPF -llvm_targets_NVPTX -llvm_targets_AMDGPU
+sys-firmware/intel-microcode		hostonly
+media-video/ffmpeg			alsa x264 x265 vpx opus vorbis lame openssl -gnutls -vaapi -fontconfig -opengl -libass -truetype
+sys-devel/gcc				lto
+dev-libs/glib				-mime -elf
+net-wireless/wpa_supplicant		-mesh -fils -mbo
+app-text/mandoc				system-man
+sys-kernel/linux-firmware		savedconfig
+dev-debug/strace			elfutils
+media-libs/libva			X glx
+media-libs/mesa				X
+media-libs/libglvnd			X
+media-libs/freetype			X harfbuzz
+media-libs/harfbuzz			-graphite
+media-libs/libplacebo			-shaderc
+media-libs/libepoxy			X
+x11-libs/cairo				X
+x11-libs/pango				X
+x11-libs/libxkbcommon			X
+dev-python/pillow			-jpeg xcb webp
+media-libs/libwebp			-jpeg -png
+dev-lang/python				ncurses readline
+media-fonts/noto			-extra
+media-fonts/noto-emoji			-icons
+app-shells/bash-completion		-eselect
+app-text/xmlto				-text
+sys-process/procps			ncurses
+sys-apps/iproute2			minimal -iptables
+net-libs/gnutls				-post-quantum
+dev-lang/python				-ensurepip
+llvm-core/llvm-toolchain-symlinks	native-symlinks
+llvm-core/lld-toolchain-symlinks	native-symlinks
+llvm-core/clang-toolchain-symlinks	native-symlinks
+llvm-runtimes/libunwind			static-libs
+llvm-runtimes/compiler-rt-sanitizers	-asan -cfi -ctx-profile -dfsan -gwp-asan -hwasan -libfuzzer -lsan -memprof -msan -nsan -rtsan -safestack -scudo -tsan -ubsan -xray
+media-libs/libva-intel-media-driver	X
+sys-apps/util-linux			-su
+sys-apps/shadow				su
+sys-apps/openrc				-netifrc
+app-portage/gemato			-gpg
+dev-lang/perl				minimal
+dev-perl/File-Slurper			minimal
+app-arch/tar				minimal
+sys-apps/hwloc				-pci
+net-misc/iputils			-caps -filecaps -suid
+sys-apps/util-linux			-suid
+net-wireless/wpa_supplicant		-ap
+app-shells/bash				-net
+dev-vcs/git				-rust -gpg -safe-directory -webdav
+app-crypt/gnupg				-smartcard -tofu
+net-libs/gnutls				-tls-heartbeat
+dev-libs/libffi				-exec-static-trampoline
+sys-apps/sandbox			-nnp
+sys-apps/systemd-utils			-kmod -sysctl
+net-misc/openssh			-seccomp
+app-shells/zsh				-pcre
