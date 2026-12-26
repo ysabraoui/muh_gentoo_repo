@@ -1,0 +1,10 @@
+post_pkg_postinst() {
+	for file in \
+		/etc/ssh/ssh_config.d/9999999gentoo.conf \
+		/etc/ssh/ssh_config.d/9999999gentoo-security.conf \
+		/etc/ssh/sshd_config.d/9999999gentoo-subsystem.conf \
+		/etc/ssh/sshd_config.d/9999999gentoo-security.conf
+	do
+		[[ -f "$file" ]] && rm "$file"
+	done
+}

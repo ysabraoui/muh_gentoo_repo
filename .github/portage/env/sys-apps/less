@@ -1,0 +1,3 @@
+post_pkg_postinst() {
+	[[ -f /etc/env.d/70less ]] && rm /etc/env.d/70less
+}
