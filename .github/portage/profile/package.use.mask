@@ -1,0 +1,2 @@
+sys-libs/glibc	-custom-cflags -static-libs
+sys-devel/gcc	-custom-cflags

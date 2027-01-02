@@ -1,0 +1,7 @@
+post_pkg_postinst() {
+	mv /usr/bin/ncdu-bin /usr/bin/ncdu
+}
+
+post_pkg_postrm() {
+	rm -f /usr/bin/ncdu
+}

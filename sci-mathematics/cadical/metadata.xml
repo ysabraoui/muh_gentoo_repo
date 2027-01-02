@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+
+<pkgmetadata>
+  <maintainer type="project" proxied="maintainer-and-proxy">
+    <email>sci-mathematics@gentoo.org</email>
+    <name>Gentoo Mathematics Project</name>
+  </maintainer>
+  <maintainer type="person" proxied="yes">
+    <email>rincat@rincat.dev</email>
+    <name>Rin Cat (鈴猫)</name>
+  </maintainer>
+  <longdescription>
+    The goal of CaDiCaL is to provide a clean and efficient state-of-the-art
+    CDCL solver, which is also easy to understand and change.
+  </longdescription>
+  <upstream>
+    <bugs-to>https://github.com/arminbiere/cadical/issues/</bugs-to>
+    <remote-id type="github">arminbiere/cadical</remote-id>
+  </upstream>
+</pkgmetadata>

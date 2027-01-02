@@ -1,0 +1,3 @@
+post_pkg_postinst() {
+	[[ -f /etc/DIR_COLORS ]] && rm /etc/DIR_COLORS
+}

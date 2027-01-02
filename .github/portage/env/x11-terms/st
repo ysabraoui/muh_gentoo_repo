@@ -1,0 +1,3 @@
+post_src_unpack() {
+	sed -i 's/-lrt\>//; s/-lutil\>//' "${S}"/config.mk
+}

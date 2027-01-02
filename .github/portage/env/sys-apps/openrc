@@ -1,0 +1,13 @@
+post_pkg_postinst() {
+	rc-update del systemd-tmpfiles-setup boot
+	rc-update del systemd-tmpfiles-setup-dev sysinit
+	rc-update del binfmt boot
+	rc-update del hwclock boot
+	rc-update del save-keymaps boot
+	rc-update del save-termencoding boot
+	rc-update del netmount default
+	rc-update del kmod-static-nodes sysinit
+	rc-update del mtab boot
+	rc-update del local default nonetwork
+	rc-update del bootmisc boot
+}

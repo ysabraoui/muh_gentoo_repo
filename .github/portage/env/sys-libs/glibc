@@ -1,0 +1,5 @@
+post_pkg_postinst() {
+	ln -sfnr /usr/lib64/libdl.so.2 /usr/lib64/libdl.so
+	ln -sfnr /usr/lib64/libpthread.so.0 /usr/lib64/libpthread.so
+	ln -sfnr /usr/lib64/librt.so.1 /usr/lib64/librt.so
+}

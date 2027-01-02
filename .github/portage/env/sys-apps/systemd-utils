@@ -1,0 +1,3 @@
+post_pkg_postinst() {
+	sed -i 's/^NamePolicy=.*/NamePolicy=keep kernel/' /usr/lib/systemd/network/99-default.link
+}
